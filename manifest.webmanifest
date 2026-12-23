@@ -1,0 +1,19 @@
+{
+  "name": "FACTORY 8086",
+  "short_name": "FACTORY 8086",
+  "description": "Simulador industrial retrô de construção, produção e automação com Assembly 8086.",
+  "lang": "pt-BR",
+  "start_url": "/factory-8086/",
+  "scope": "/factory-8086/",
+  "display": "fullscreen",
+  "background_color": "#15191c",
+  "theme_color": "#15191c",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

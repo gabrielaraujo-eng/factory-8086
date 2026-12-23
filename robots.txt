@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gabrielaraujo-eng.github.io/factory-8086/sitemap.xml
