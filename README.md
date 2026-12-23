@@ -4,24 +4,25 @@ Simulador industrial retrô de construção, produção e automação com uma CP
 
 ## Estado atual
 
-**Fase 1 — Fundação: implementada**
+**Fundação e produção: implementadas e testadas**
 
-- Menu inicial, estado central, mapa Canvas 2D e grade 18 × 11.
-- Construção, colisões, seleção, inspeção, remoção e rotação.
-- Interface responsiva e salvamento local versionado.
-- Movimentação funcional: selecione **MOVER**, clique no equipamento e depois em uma célula livre.
+- Construção, colisões, seleção, remoção, movimentação e rotação física.
+- Produção com ferro, cobre, componentes mecânicos, elétricos e peças.
+- Energia com limite efetivo, desgaste, calendário e estados operacionais.
+- Interface responsiva com menu mobile.
+- Salvamento manual e automático versionado.
 
-**Fase 2 — Produção: implementada e corrigida**
+**Fase 3 — CPU virtual: núcleo iniciado**
 
-- Inventário real de ferro, cobre, componentes mecânicos, componentes elétricos e peças.
-- Receitas funcionais para torno, prensa e bancada de montagem.
-- Torno: ferro → componentes mecânicos.
-- Prensa: cobre → componentes elétricos.
-- Bancada: componentes mecânicos + componentes elétricos → peças processadas.
-- Compra acessível de ferro, cobre e componentes elétricos.
-- Processamento baseado em tempo, progresso por máquina e estados operacionais.
-- Loop de simulação independente do desenho do Canvas.
-- Controles de iniciar/pausar e velocidades 1×, 2× e 4×.
+- Registradores de 16 bits: AX, BX, CX, DX, SI, DI, BP, SP e IP.
+- Partes de 8 bits: AH, AL, BH, BL, CH, CL, DH e DL.
+- Memória virtual com limites de leitura e escrita.
+- Flags ZF, CF, SF, OF e PF.
+- Parser de Assembly com labels, comentários e validação de operandos.
+- Instruções funcionais: MOV, ADD, SUB, INC, DEC, CMP, JMP, JE, JZ, JNE, JNZ, NOP e HLT.
+- Execução passo a passo e limite contra loops excessivos.
+
+O núcleo da CPU ainda precisa ser conectado ao terminal visual e ao controlador de entradas/saídas das máquinas. As esteiras também continuam pendentes e serão implementadas antes da automação completa.
 
 ## Como executar
 
@@ -33,12 +34,11 @@ python3 -m http.server 8080
 
 Depois acesse `http://localhost:8080`.
 
-## Próximas fases
+## Próximas etapas
 
-1. **CPU 8086:** registradores, memória, flags, parser e interpretador.
-2. **Automação:** sensores, atuadores e comunicação entre CPU e máquinas.
-3. **Gerenciamento:** energia completa, economia, contratos, funcionários e manutenção.
-4. **Campanha:** missões, tutorial, progressão e modo livre.
-5. **Polimento:** animações, áudio, responsividade avançada, otimização e testes finais.
-
-A logística visual entre esteiras e máquinas será aprofundada junto à Fase de Automação.
+1. Terminal visual e integração da CPU com o jogo.
+2. Esteiras e logística real de materiais.
+3. Controladores, sensores e atuadores.
+4. Contratos, funcionários, manutenção e pesquisa.
+5. Campanha, tutorial, progressão e modo livre.
+6. Polimento, áudio, otimização e testes finais.
