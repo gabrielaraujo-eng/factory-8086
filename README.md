@@ -6,14 +6,14 @@ Simulador industrial retrô de construção, produção e automação com uma CP
 
 - Fundação: construção, colisões, seleção, remoção, movimentação, rotação, energia, calendário, desgaste, menu mobile e autosave.
 - Produção: cadeia de ferro, cobre, componentes mecânicos, componentes elétricos e peças processadas.
-- CPU virtual: registradores, memória, flags, parser, terminal visual e execução passo a passo.
-- Instruções: MOV, PUSH, POP, ADD, SUB, INC, DEC, MUL, DIV, AND, OR, XOR, NOT, CMP, TEST, JMP, JE, JZ, JNE, JNZ, JC, JNC, JG, JL, CALL, RET, NOP e HLT.
+- CPU virtual: registradores, memória, flags, parser, terminal visual, pilha, sub-rotinas e execução passo a passo.
 - Automação: mapa de I/O com sensor, motor, esteira e lâmpada.
-- Logística inicial: materiais entram em uma fila e atravessam esteiras durante a simulação; o Canvas mostra os itens em trânsito e o atuador de esteira altera sua velocidade.
+- Logística inicial: materiais em trânsito nas esteiras com visualização no Canvas.
+- Gerenciamento inicial: economia com histórico, contratos de peças, salários de funcionários, manutenção e pesquisa tecnológica.
 
 ## Limitações atuais
 
-A logística inicial já transporta materiais por esteiras, mas ainda precisa conectar formalmente entradas e saídas entre máquinas específicas. Contratos, funcionários, pesquisa, campanha e áudio permanecem nas próximas etapas.
+A logística ainda precisa conectar formalmente entradas e saídas entre máquinas específicas. Os sistemas de gerenciamento possuem regras funcionais iniciais, mas ainda precisam de painéis visuais dedicados. Campanha, tutorial, modo livre, áudio e polimento permanecem nas próximas etapas.
 
 ## Execução
 
