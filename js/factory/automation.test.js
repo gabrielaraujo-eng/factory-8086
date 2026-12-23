@@ -9,16 +9,17 @@ if(!belt.ok)throw new Error('Não foi possível construir a esteira de integraç
 state.selectedId=1;
 const rotated=rotateMachine(state);
 if(!rotated.ok||state.machines[0].direction!=='south')throw new Error('Rotação não alterou a direção da esteira');
+for(let i=0;i<3;i++)rotateMachine(state);
+if(state.machines[0].direction!=='east')throw new Error('A esteira não retornou para a direção leste');
 state.buildType='lathe';
 const placed=placeMachine(state,4,1);
 if(!placed.ok)throw new Error('Não foi possível construir o torno de integração');
 queueMaterial(state,'iron',2);
-tickMachineControllers(state);
-tickLogistics(state,0.1);
+for(let i=0;i<30;i++){tickMachineControllers(state);tickLogistics(state,.5);}
 const machine=state.machines[1];
-if((machine.inputBuffer.iron||0)!==2)throw new Error('Material não chegou ao buffer real da máquina');
+if((machine.inputBuffer.iron||0)!==2)throw new Error('Material não percorreu a esteira até o buffer correto');
 if(!machine.io||!machine.controller)throw new Error('I/O ou controlador individual não foi criado');
 tickProduction(state,4);
 if(machine.status!=='Operando'&&machine.status!=='Ociosa')throw new Error('Máquina não entrou no ciclo de produção');
 if((machine.inputBuffer.iron||0)!==0)throw new Error('Produção não consumiu o buffer de entrada');
-console.log('OK: automação individual, buffer, direção e produção integrados.');
+console.log('OK: automação individual, buffer, direção, transporte e produção integrados.');
