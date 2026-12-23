@@ -1,0 +1,1 @@
+export function tickProgression(state){const p=state.progression;if(!p||p.completed)return;p.progress=Math.min(p.target,state.inventory.parts);if(p.progress>=p.target){p.completed=true;state.money+=p.reward;state.economy.revenue+=p.reward;state.economy.history.push({date:state.date,type:'income',amount:p.reward,note:'Missão concluída: '+p.mission});}}
