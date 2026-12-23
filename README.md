@@ -4,41 +4,20 @@ Simulador industrial retrô de construção, produção e automação com uma CP
 
 ## Estado atual
 
-**Fundação e produção: implementadas e testadas**
+- Fundação: construção, colisões, seleção, remoção, movimentação, rotação, energia, calendário, desgaste, menu mobile e autosave.
+- Produção: cadeia de ferro, cobre, componentes mecânicos, componentes elétricos e peças processadas.
+- CPU virtual: registradores, memória, flags, parser, terminal visual e execução passo a passo.
+- Automação: mapa de I/O com sensor, motor, esteira e lâmpada.
+- Logística inicial: materiais entram em uma fila e atravessam esteiras durante a simulação; o Canvas mostra os itens em trânsito e o atuador de esteira altera sua velocidade.
 
-- Construção, colisões, seleção, remoção, movimentação e rotação física.
-- Produção com ferro, cobre, componentes mecânicos, elétricos e peças.
-- Energia com limite efetivo, desgaste, calendário e estados operacionais.
-- Interface responsiva com menu mobile.
-- Salvamento manual e automático versionado.
+## Limitações atuais
 
-**Fase 3 — CPU virtual: núcleo iniciado**
+A logística inicial já transporta materiais por esteiras, mas ainda precisa conectar formalmente entradas e saídas entre máquinas específicas. Contratos, funcionários, pesquisa, campanha e áudio permanecem nas próximas etapas.
 
-- Registradores de 16 bits: AX, BX, CX, DX, SI, DI, BP, SP e IP.
-- Partes de 8 bits: AH, AL, BH, BL, CH, CL, DH e DL.
-- Memória virtual com limites de leitura e escrita.
-- Flags ZF, CF, SF, OF e PF.
-- Parser de Assembly com labels, comentários e validação de operandos.
-- Instruções funcionais: MOV, ADD, SUB, INC, DEC, CMP, JMP, JE, JZ, JNE, JNZ, NOP e HLT.
-- Execução passo a passo e limite contra loops excessivos.
-
-O núcleo da CPU ainda precisa ser conectado ao terminal visual e ao controlador de entradas/saídas das máquinas. As esteiras também continuam pendentes e serão implementadas antes da automação completa.
-
-## Como executar
-
-Abra `index.html` em um navegador moderno. Como os módulos usam JavaScript ES Modules, recomenda-se um servidor estático local:
+## Execução
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Depois acesse `http://localhost:8080`.
-
-## Próximas etapas
-
-1. Terminal visual e integração da CPU com o jogo.
-2. Esteiras e logística real de materiais.
-3. Controladores, sensores e atuadores.
-4. Contratos, funcionários, manutenção e pesquisa.
-5. Campanha, tutorial, progressão e modo livre.
-6. Polimento, áudio, otimização e testes finais.
+Acesse `http://localhost:8080` em um navegador moderno.
