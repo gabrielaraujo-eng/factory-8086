@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">FACTORY 8086 — fábrica industrial retrô</title>
+  <desc id="desc">Banner com uma fábrica em grade, bancada, torno, prensa, esteira, materiais e terminal Assembly 8086.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15191c"/><stop offset="1" stop-color="#263338"/></linearGradient>
+    <linearGradient id="crt" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#17251f"/><stop offset="1" stop-color="#08100d"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#5d716b" stroke-opacity=".22" stroke-width="2"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="720" fill="url(#bg)"/>
+  <path d="M0 548H1600V720H0z" fill="#101518"/>
+  <path d="M0 470L260 395 520 448 780 348 1050 424 1310 302 1600 376V720H0z" fill="#202c30"/>
+  <path d="M0 470L260 395 520 448 780 348 1050 424 1310 302 1600 376" fill="none" stroke="#6f817c" stroke-opacity=".34" stroke-width="5"/>
+  <g opacity=".75"><path d="M110 390V155h22v235M140 240h220v18H140M318 240v150h18V240M1320 310V82h24v228M1344 150h174v18h-174M1500 150v160h18V150" fill="#46575a"/><path d="M0 150h1600M0 184h1600" stroke="#526467" stroke-opacity=".18" stroke-width="3"/></g>
+  <g transform="translate(70 76)">
+    <text x="0" y="0" fill="#9ed68e" font-family="monospace" font-size="22" letter-spacing="7">INDUSTRIAL AUTOMATION SYSTEM</text>
+    <text x="0" y="88" fill="#e5aa5a" font-family="monospace" font-weight="700" font-size="82" letter-spacing="5">FACTORY <tspan fill="#d7d4c4">8086</tspan></text>
+    <text x="4" y="130" fill="#b7c6bf" font-family="monospace" font-size="23">CONSTRUA · PRODUZA · PROGRAME · AUTOMATIZE</text>
+    <rect y="158" width="570" height="5" fill="#9ed68e"/>
+  </g>
+  <g transform="translate(80 290)">
+    <rect width="760" height="300" rx="8" fill="#29383b" stroke="#71807d" stroke-width="4"/>
+    <rect x="26" y="26" width="708" height="248" fill="#354446" stroke="#647571" stroke-width="3"/>
+    <rect x="26" y="26" width="708" height="248" fill="url(#grid)"/>
+    <g transform="translate(80 80)"><rect width="116" height="76" rx="5" fill="#8fae9a" stroke="#172021" stroke-width="6"/><text x="58" y="46" text-anchor="middle" fill="#182022" font-family="monospace" font-size="15" font-weight="700">BANCADA</text><circle cx="19" cy="19" r="6" fill="#d7d4c4"/></g>
+    <g transform="translate(270 111)"><rect width="170" height="76" rx="5" fill="#c69a61" stroke="#172021" stroke-width="6"/><text x="85" y="46" text-anchor="middle" fill="#182022" font-family="monospace" font-size="17" font-weight="700">TORNO</text><circle cx="85" cy="38" r="22" fill="none" stroke="#9ed68e" stroke-width="4"/></g>
+    <g transform="translate(510 70)"><rect width="82" height="150" rx="5" fill="#be6c62" stroke="#172021" stroke-width="6"/><text x="41" y="83" text-anchor="middle" fill="#182022" font-family="monospace" font-size="13" font-weight="700" transform="rotate(-90 41 83)">PRENSA</text></g>
+    <g transform="translate(165 206)"><rect width="420" height="40" rx="8" fill="#7098a4" stroke="#172021" stroke-width="6"/><path d="M26 20h368" stroke="#172021" stroke-width="5" stroke-dasharray="24 13"/><circle cx="110" cy="20" r="9" fill="#e5aa5a"/><circle cx="300" cy="20" r="9" fill="#e5aa5a"/></g>
+    <text x="30" y="292" fill="#9ed68e" font-family="monospace" font-size="14">MAPA CANVAS 2D // GRADE 18 × 11 // SIMULAÇÃO ATIVA</text>
+  </g>
+  <g transform="translate(930 295)">
+    <rect width="585" height="325" rx="10" fill="#12191b" stroke="#b48449" stroke-width="5"/>
+    <rect x="20" y="20" width="545" height="245" rx="4" fill="url(#crt)" stroke="#51645d" stroke-width="3"/>
+    <g fill="#9ed68e" font-family="monospace" font-size="22"><text x="42" y="65">F8-CTRL // TERMINAL 8086</text><text x="42" y="109">MOV AL, [SENSOR]</text><text x="42" y="143">CMP AL, 1</text><text x="42" y="177">JE ON</text><text x="42" y="211">MOV [MOTOR], 1</text><text x="42" y="245">MOV [CONVEYOR], 1</text></g>
+    <rect x="20" y="282" width="545" height="22" fill="#25352d"/><circle cx="42" cy="293" r="6" fill="#9ed68e" filter="url(#glow)"/><text x="62" y="300" fill="#d7d4c4" font-family="monospace" font-size="13">CPU PRONTA // SENSOR · MOTOR · CONVEYOR · LAMP</text>
+  </g>
+  <g transform="translate(940 90)"><rect width="530" height="116" fill="#1c2729" stroke="#657572" stroke-width="3"/><text x="24" y="35" fill="#b7c6bf" font-family="monospace" font-size="15" letter-spacing="3">OFICINA INDUSTRIAL · 1979</text><text x="24" y="77" fill="#e5aa5a" font-family="monospace" font-size="25">CAIXA $12.000</text><text x="274" y="77" fill="#9ed68e" font-family="monospace" font-size="25">ENERGIA 100 kW</text><text x="24" y="101" fill="#b7c6bf" font-family="monospace" font-size="14">PEÇAS 0   CONTRATO 0/10   DATA 01/01/1979</text></g>
+</svg>

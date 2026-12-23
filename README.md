@@ -8,6 +8,8 @@
 
 > Simulador industrial retrô de construção, produção e automação com uma CPU virtual inspirada no Intel 8086.
 
+[![Banner do FACTORY 8086 — fábrica retrô, máquinas e terminal Assembly](assets/factory-8086-banner.svg)](https://gabrielaraujo-eng.github.io/factory-8086/)
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/factory-8086)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/factory-8086)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/factory-8086)
@@ -69,35 +71,13 @@ js/assembly/*.test.js              testes da CPU e do sistema de I/O
 js/systems/systems.test.js         testes de progressão e manutenção
 ```
 
-## Executar localmente
-
-Não é necessário instalar dependências. Inicie um servidor HTTP simples na pasta do projeto:
-
-```bash
-python3 -m http.server 8080
-```
-
-Depois, acesse:
-
-```text
-http://localhost:8080
-```
-
-Para executar os testes:
-
-```bash
-for f in $(find js -type f -name '*.test.js' | sort); do
-  node --experimental-default-type=module "$f"
-done
-```
-
 ## Salvamento e privacidade
 
 O progresso fica no `localStorage` deste navegador e dispositivo. Salvamentos exportados são arquivos JSON locais escolhidos pelo jogador. O jogo não exige conta, backend ou envio do progresso para um servidor.
 
-## GitHub Pages
+## Publicação
 
-O projeto foi preparado para publicação como site estático no GitHub Pages:
+O jogo está disponível como site estático no GitHub Pages:
 
 [https://gabrielaraujo-eng.github.io/factory-8086/](https://gabrielaraujo-eng.github.io/factory-8086/)
 
