@@ -1,0 +1,7 @@
+import {MACHINE_TYPES} from '../core/state.js';
+import {placeMachine} from './building-system.js';
+import {queueMaterial,tickLogistics} from './logistics-system.js';
+import {tickMachineControllers} from './automation-system.js';
+import {tickProduction} from './production-system.js';
+const state={buildType:'lathe',money:10000,machines:[],nextMachineId:1,inventory:{iron:2,copper:0,mechanical:0,electrical:0,parts:0},logistics:{items:[],pending:{},connections:[],nextId:1,transported:0,clock:0},simulation:{running:true,speed:1,elapsed:0},calendar:{day:1,month:1,year:1979,elapsed:0},energy:{capacity:100,generation:100},metrics:{producedParts:0},employees:[],research:{completed:[]}};
+const placed=placeMachine(state,1,1);if(!placed.ok)throw new Error('Não foi possível construir o torno de integração');queueMaterial(state,'iron',2);tickMachineControllers(state);tickLogistics(state,0.1);const machine=state.machines[0];if((machine.inputBuffer.iron||0)!==2)throw new Error('Material não chegou ao buffer real da máquina');if(!machine.io||!machine.controller)throw new Error('I/O ou controlador individual não foi criado');tickProduction(state,4);if(machine.status!=='Operando'&&machine.status!=='Ociosa')throw new Error('Máquina não entrou no ciclo de produção');if((machine.inputBuffer.iron||0)!==0)throw new Error('Produção não consumiu o buffer de entrada');console.log('OK: automação individual, buffer e produção integrados.');
