@@ -1,0 +1,6 @@
+export const MACHINE_TYPES = {workbench:{name:'Bancada de montagem',shortName:'BANCADA',cost:1200,power:5,width:1,height:1,color:'#8fae9a'},lathe:{name:'Torno mecânico',shortName:'TORNO',cost:2800,power:12,width:2,height:1,color:'#c69a61'},press:{name:'Prensa básica',shortName:'PRENSA',cost:3400,power:18,width:1,height:2,color:'#be6c62'},conveyor:{name:'Esteira transportadora',shortName:'ESTEIRA',cost:600,power:3,width:2,height:1,color:'#7098a4'}};
+export const GRID={cols:18,rows:11,cell:64};
+export function createInitialState(){return{version:1,money:12000,date:'01 JAN 1979',zoom:1,tool:'select',buildType:'workbench',selectedId:null,machines:[],nextMachineId:1};}
+export function getMachinePower(state){return state.machines.reduce((total,m)=>total+MACHINE_TYPES[m.type].power,0);}
+export function getMachineAt(state,col,row){return state.machines.find(m=>col>=m.col&&col<m.col+MACHINE_TYPES[m.type].width&&row>=m.row&&row<m.row+MACHINE_TYPES[m.type].height);}
+export function canPlace(state,type,col,row,ignoreId=null){const spec=MACHINE_TYPES[type];if(col<0||row<0||col+spec.width>GRID.cols||row+spec.height>GRID.rows)return false;return !state.machines.some(m=>m.id!==ignoreId&&col< m.col+MACHINE_TYPES[m.type].width&&col+spec.width>m.col&&row<m.row+MACHINE_TYPES[m.type].height&&row+spec.height>m.row);}
